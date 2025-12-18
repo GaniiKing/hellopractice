@@ -1,0 +1,31 @@
+{{
+  "tables": {{
+    "students": {{
+      "columns": {{
+        "id": "INT PRIMARY KEY",
+        "name": "TEXT",
+        "department": "TEXT",
+        "year": "INT"
+      }}
+    }},
+    "marks": {{
+      "columns": {{
+        "id": "INT PRIMARY KEY",
+        "student_id": "INT",
+        "subject": "TEXT",
+        "score": "INT"
+      }},
+      "relationships": {{
+        "student_id": "students.id"
+      }}
+    }},
+    "events": {{
+      "columns": {{
+        "event_id": "INT PRIMARY KEY",
+        "event_name": "TEXT",
+        "date": "DATE",
+        "location": "TEXT"
+      }}
+    }}
+  }}
+}}
