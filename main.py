@@ -18,6 +18,8 @@ def speak(text):
     engine.say(text)
     engine.runAndWait()
 
+    
+
 client = SambaNova(
     api_key="f16fd6cf-a115-484d-aa12-93935e664f42",
     base_url="https://api.sambanova.ai/v1",
